@@ -1,22 +1,3 @@
-"""DPD sample corpus → project-level (default) or per-subgraph SGR artifacts.
-
-Expected on-disk layout (from ``sample_java_projects``)::
-
-    <project>/
-      javas/{class_id}.java
-      subgraph/subgraph_{root}.json   # optional catalog / old per-subgraph mode
-      nodes.csv
-      labels.csv
-
-Default (project mode) writes one sample per project::
-
-    <output>/<project>/
-      metadata.yaml
-      files/javas/*.java.sgr.yaml
-      full_project_graph.yaml
-      project_sgr.yaml
-"""
-
 from __future__ import annotations
 
 import csv
@@ -52,7 +33,6 @@ def _safe_name(name: str) -> str:
 
 
 def load_nodes_csv(project_dir: str | Path) -> dict[str, dict[str, str]]:
-    """Map ``class_id`` → row from ``nodes.csv``."""
     path = Path(project_dir) / "nodes.csv"
     if not path.is_file():
         raise FileNotFoundError(f"Missing nodes.csv in {project_dir}")
@@ -222,7 +202,6 @@ def _coerce_subgraph_spec(project_dir: Path, subgraph: str | Path) -> SubgraphSp
 
 
 def load_labels_csv(project_dir: str | Path) -> dict[str, str]:
-    """Map ``class_id`` → pattern label from ``labels.csv`` (if present)."""
     path = Path(project_dir) / "labels.csv"
     if not path.is_file():
         return {}

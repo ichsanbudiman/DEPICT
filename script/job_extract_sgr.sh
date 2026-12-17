@@ -1,15 +1,4 @@
 #!/bin/bash -l
-#
-# SLURM job: extract SGRs for the active gold projects.
-# Written for an Lmod cluster with "bear-apps" modules (University of
-# Birmingham BlueBEAR). On another cluster, change the module lines below.
-#
-# Pass site-specific options on the command line, for example:
-#   sbatch --account=<your_account> --qos=<your_qos> \
-#          --mail-user=<you@example.org> --mail-type=END,FAIL \
-#          script/job_extract_sgr.sh
-# Set DEPICT_VENV to choose where the virtualenv is created
-# (default: $HOME/venvs/depict-<BB_CPU or generic>).
 
 #SBATCH --job-name=extract_sgr
 #SBATCH --time=48:00:00

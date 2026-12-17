@@ -1,9 +1,3 @@
-"""Graph builder: Semantic Model → CPG nodes/edges (SGR v1).
-
-Statements and expressions are separate node kinds.
-Every relationship edge uses ``source`` / ``target`` / ``type``.
-"""
-
 from __future__ import annotations
 
 from symbolic_extractors.base_extractor import JAVA_PRIMITIVES, id_allocator
@@ -36,7 +30,6 @@ MODIFIER_FLAGS = (
     "protected",
 )
 
-# Common JDK receivers → (declaring type FQN, library package)
 JDK_RECEIVER_TYPES = {
     "System.out": ("java.io.PrintStream", "java.io"),
     "System.err": ("java.io.PrintStream", "java.io"),
@@ -771,7 +764,7 @@ class GraphBuilder:
         if typed:
             return typed
 
-        # 1b) Receiver typed as ExternalType / unknown project type → external stub
+        # 1b) Receiver typed as ExternalType / unknown project type -> external stub
         #     (do NOT fall through to same-class method name; that breaks Decorator).
         if recv_type and name:
             owner = next((n for n in self.nodes if n["id"] == recv_type), None)
@@ -785,7 +778,7 @@ class GraphBuilder:
                 owner_name = owner.get("qualified_name") or owner.get("name") or ""
                 return self._external_method_id(owner_name, name)
 
-        # 2) Textual receiver like "strategy" / "observer" → variable/field type
+        # 2) Textual receiver like "strategy" / "observer" -> variable/field type
         if call.receiver_expression and name:
             recv_name = call.receiver_expression.split(".")[-1]
             nid = self._resolve_name(recv_name)
@@ -939,7 +932,7 @@ class GraphBuilder:
                     return tid, "field"
                 if t.get("type") == "Parameter":
                     return tid, "parameter"
-            # Nested FieldAccess: this.x → RECEIVER(this) + READS_FIELD(x) on same node
+            # Nested FieldAccess: this.x -> RECEIVER(this) + READS_FIELD(x) on same node
             n = node_by_id.get(recv_id) or {}
             if n.get("type") == "FieldAccess":
                 for fid in field_reads.get(recv_id, []):

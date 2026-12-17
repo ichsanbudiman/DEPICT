@@ -1,9 +1,3 @@
-# Locked Adapter→Facade training remap (20 stems). Filename stays *_Adapter.
-# Currently applied. Undo: remap_adapter_as_facade.py --undo (see
-# logs/versions/adapter_as_facade/README.md).
-# v4 gold CSV is not edited. Re-run remap_adapter_as_facade.py --apply after convert.
-# Do not apply the pass-2 trio (commented below): that was Adapter 25→22 / Facade 88→91.
-# Columns: folder<TAB>stem
 ChenSun	subgraph_com_mysql_jdbc_ConnectionImpl_Adapter
 ChenSun	subgraph_com_mysql_jdbc_BlobFromLocator_Adapter
 JRefactory_v2.6.24	subgraph_org_acm_seguin_uml_UMLPackage_Adapter

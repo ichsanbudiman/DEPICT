@@ -1,13 +1,4 @@
 #!/bin/bash -l
-#
-# SLURM job: convert extracted SGRs into graph.json files.
-# Written for an Lmod cluster with "bear-apps" modules (University of
-# Birmingham BlueBEAR). On another cluster, change the module lines below.
-#
-# Pass site-specific options on the command line, for example:
-#   sbatch --account=<your_account> script/job_from_sgr.sh
-# Set DEPICT_VENV to choose where the virtualenv is created
-# (default: $HOME/venvs/depict-<BB_CPU or generic>).
 
 #SBATCH --job-name=from_sgr
 #SBATCH --cpus-per-task=2

@@ -1,0 +1,2 @@
+JRefactory_v2.6.24	subgraph_org_acm_seguin_refactor_type_RenameTypeVisitor_Visitor
+JRefactory_v2.6.24	subgraph_org_acm_seguin_refactor_method_RemoveMethodFromSubclassVisitor_Visitor

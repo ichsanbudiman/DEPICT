@@ -1,0 +1,12 @@
+ASEME
+Azureus_v2.5.0.0
+DrJava_v20030203
+JEdit_v4.2_(From_Source)
+JHotDraw_v5.4b2
+Lucene_v2.3.1
+Xerces_v2.9.0
+archaius
+cdo
+hivedb
+ocl
+petals-studio

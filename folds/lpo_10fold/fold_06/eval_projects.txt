@@ -1,0 +1,7 @@
+Log4J_v1.2.1
+Xalan_v2.7.0
+ant
+biomixer
+de-webapp
+jbehave-core
+sslr

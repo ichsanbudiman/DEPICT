@@ -28,7 +28,7 @@ TYPE_DECLARATIONS = (
 class ast_extractor(base_extractor):
     """
     Pipeline:
-      Java bytes → tree-sitter AST → nested extract → Semantic Model → Graph
+      Java bytes -> tree-sitter AST -> nested extract -> Semantic Model -> Graph
     """
 
     def __init__(

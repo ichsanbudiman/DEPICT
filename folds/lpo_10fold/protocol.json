@@ -1,0 +1,280 @@
+{
+  "schema": "dpd_graph_v5_lpo",
+  "n_folds": 10,
+  "n_graphs": 289,
+  "n_projects": 97,
+  "six_class": [
+    "Adapter",
+    "Factory",
+    "Facade",
+    "Observer",
+    "Visitor",
+    "None"
+  ],
+  "gold_to_six": {
+    "AbstractFactory": "Factory",
+    "FactoryMethod": "Factory"
+  },
+  "jrefactory_folder": "JRefactory_v2.6.24",
+  "jrefactory_visitor_graphs": 19,
+  "rules": [
+    "Each project except JRefactory is eval in exactly one fold.",
+    "JRefactory is always in train_projects.txt; never in eval_projects.txt.",
+    "JRefactory Visitor stems in eval_visitor_balls.txt are eval; other JRefactory graphs stay train.",
+    "Loader: eval = gold.active graphs of eval_projects plus the listed balls.",
+    "Loader: train = gold.active graphs of train_projects minus those balls.",
+    "Do not copy v4 six_class_10fold_swap_grown splits."
+  ],
+  "folds": [
+    {
+      "fold": "fold_01",
+      "n_train_projects": 90,
+      "n_eval_projects": 7,
+      "n_visitor_balls": 1,
+      "n_train_graphs": 254,
+      "n_eval_graphs": 35,
+      "train_six": {
+        "Adapter": 22,
+        "Factory": 77,
+        "Facade": 78,
+        "Observer": 20,
+        "Visitor": 32,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 3,
+        "Factory": 8,
+        "Facade": 10,
+        "Observer": 3,
+        "Visitor": 8,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_02",
+      "n_train_projects": 85,
+      "n_eval_projects": 12,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 262,
+      "n_eval_graphs": 27,
+      "train_six": {
+        "Adapter": 23,
+        "Factory": 77,
+        "Facade": 81,
+        "Observer": 20,
+        "Visitor": 36,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 2,
+        "Factory": 8,
+        "Facade": 7,
+        "Observer": 3,
+        "Visitor": 4,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_03",
+      "n_train_projects": 85,
+      "n_eval_projects": 12,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 265,
+      "n_eval_graphs": 24,
+      "train_six": {
+        "Adapter": 23,
+        "Factory": 77,
+        "Facade": 81,
+        "Observer": 21,
+        "Visitor": 37,
+        "None": 26
+      },
+      "eval_six": {
+        "Adapter": 2,
+        "Factory": 8,
+        "Facade": 7,
+        "Observer": 2,
+        "Visitor": 3,
+        "None": 2
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_04",
+      "n_train_projects": 85,
+      "n_eval_projects": 12,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 264,
+      "n_eval_graphs": 25,
+      "train_six": {
+        "Adapter": 23,
+        "Factory": 77,
+        "Facade": 81,
+        "Observer": 21,
+        "Visitor": 36,
+        "None": 26
+      },
+      "eval_six": {
+        "Adapter": 2,
+        "Factory": 8,
+        "Facade": 7,
+        "Observer": 2,
+        "Visitor": 4,
+        "None": 2
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_05",
+      "n_train_projects": 87,
+      "n_eval_projects": 10,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 261,
+      "n_eval_graphs": 28,
+      "train_six": {
+        "Adapter": 23,
+        "Factory": 77,
+        "Facade": 80,
+        "Observer": 21,
+        "Visitor": 35,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 2,
+        "Factory": 8,
+        "Facade": 8,
+        "Observer": 2,
+        "Visitor": 5,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_06",
+      "n_train_projects": 90,
+      "n_eval_projects": 7,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 255,
+      "n_eval_graphs": 34,
+      "train_six": {
+        "Adapter": 22,
+        "Factory": 74,
+        "Facade": 76,
+        "Observer": 21,
+        "Visitor": 37,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 3,
+        "Factory": 11,
+        "Facade": 12,
+        "Observer": 2,
+        "Visitor": 3,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_07",
+      "n_train_projects": 86,
+      "n_eval_projects": 11,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 265,
+      "n_eval_graphs": 24,
+      "train_six": {
+        "Adapter": 24,
+        "Factory": 77,
+        "Facade": 81,
+        "Observer": 21,
+        "Visitor": 37,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 1,
+        "Factory": 8,
+        "Facade": 7,
+        "Observer": 2,
+        "Visitor": 3,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_08",
+      "n_train_projects": 88,
+      "n_eval_projects": 9,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 263,
+      "n_eval_graphs": 26,
+      "train_six": {
+        "Adapter": 24,
+        "Factory": 76,
+        "Facade": 80,
+        "Observer": 21,
+        "Visitor": 37,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 1,
+        "Factory": 9,
+        "Facade": 8,
+        "Observer": 2,
+        "Visitor": 3,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_09",
+      "n_train_projects": 88,
+      "n_eval_projects": 9,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 260,
+      "n_eval_graphs": 29,
+      "train_six": {
+        "Adapter": 22,
+        "Factory": 76,
+        "Facade": 81,
+        "Observer": 20,
+        "Visitor": 36,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 3,
+        "Factory": 9,
+        "Facade": 7,
+        "Observer": 3,
+        "Visitor": 4,
+        "None": 3
+      },
+      "missing_eval_six": []
+    },
+    {
+      "fold": "fold_10",
+      "n_train_projects": 90,
+      "n_eval_projects": 7,
+      "n_visitor_balls": 2,
+      "n_train_graphs": 261,
+      "n_eval_graphs": 28,
+      "train_six": {
+        "Adapter": 23,
+        "Factory": 77,
+        "Facade": 78,
+        "Observer": 21,
+        "Visitor": 37,
+        "None": 25
+      },
+      "eval_six": {
+        "Adapter": 2,
+        "Factory": 8,
+        "Facade": 10,
+        "Observer": 2,
+        "Visitor": 3,
+        "None": 3
+      },
+      "missing_eval_six": []
+    }
+  ]
+}

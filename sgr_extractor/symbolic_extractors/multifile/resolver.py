@@ -78,7 +78,7 @@ def resolve_project_graph(
             return file_ctx[fid]
         return None, []
 
-    # --- Resolve ExternalType → project type ids ---
+    # --- Resolve ExternalType -> project type ids ---
     external_redirect: dict[str, str] = {}
     for node in nodes:
         if node.get("type") != "ExternalType":
@@ -411,7 +411,6 @@ def _owner_type_for_external_call(
     edges: list[dict[str, Any]],
     node_by_id: dict[str, dict],
 ) -> str | None:
-    """Follow CALLS←invocation→RECEIVER→(ACCESSES_FIELD|REFERS_TO)→HAS_TYPE."""
     call_ids = [e["source"] for e in edges if e["type"] == "CALLS" and e["target"] == em_id]
     for call_id in call_ids:
         receivers = [

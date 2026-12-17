@@ -1,0 +1,290 @@
+file_path,project_name,label,active
+A7B36ASS/ASS-CoolSystem/src/cz/fel/cvut/ass/TeacherFactory.java,A7B36ASS,AbstractFactory,1
+A7B36ASS/ASS-CoolSystem/src/cz/fel/cvut/ass/StudentFactory.java,A7B36ASS,AbstractFactory,1
+ASEME/SRMdesign/src/SRM/impl/SRMFactoryImpl.java,ASEME,AbstractFactory,1
+ASEME/StateChartPlugIn/src/statechart/impl/StatechartFactoryImpl.java,ASEME,AbstractFactory,1
+ASEME/SUCdesign/src/SUC/impl/SUCFactoryImpl.java,ASEME,AbstractFactory,1
+ASEME/AIPdesign/src/AIP/impl/AIPFactoryImpl.java,ASEME,AbstractFactory,1
+AndroidBillingLibrary/AndroidBillingLibrary/src/net/robotmedia/billing/BillingController.java,AndroidBillingLibrary,Observer,1
+Azureus v2.5.0.0/src/org/gudy/azureus2/pluginsimpl/local/messaging/MessageAdapter.java,Azureus v2.5.0.0,Adapter,1
+Azureus v2.5.0.0/src/com/aelitis/azureus/core/dht/router/impl/DHTRouterImpl.java,Azureus v2.5.0.0,Observer,1
+ChenSun/CS5430/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/ConnectionImpl.java,ChenSun,Facade,1
+ChenSun/CS5430/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/jdbc2/optional/MysqlPooledConnection.java,ChenSun,Observer,1
+ChenSun/Phase2/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/ReflectiveStatementInterceptorAdapter.java,ChenSun,Adapter,1
+ChenSun/Phase2/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/V1toV2StatementInterceptorAdapter.java,ChenSun,Adapter,1
+ChenSun/CS5430/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/Statement.java,ChenSun,None,1
+ChenSun/CS5430/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/BlobFromLocator.java,ChenSun,Facade,1
+ChenSun/Phase2/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/jdbc2/optional/MysqlDataSource.java,ChenSun,Adapter,1
+ChenSun/Phase2/jars/mysql-connector-java-5.1.18/src/com/mysql/jdbc/ConnectionProperties.java,ChenSun,None,1
+DownloadProvider/src/com/mozillaonline/providers/downloads/DownloadService.java,DownloadProvider,Facade,1
+DrJava v20020804/src/edu/rice/cs/drjava/model/repl/newjvm/InterpreterJVM.java,DrJava v20020804,Adapter,1
+DrJava v20030203/src/edu/rice/cs/drjava/model/repl/newjvm/InterpreterJVM.java,DrJava v20030203,Facade,1
+DynDNS v0.7/DNS/Address.java,DynDNS v0.7,Facade,1
+DynDNS v1.0/org/xbill/DNS/ExtendedResolver.java,DynDNS v1.0,Facade,1
+Eclipse JDT v3.4/src/org/eclipse/jdt/internal/core/DeltaProcessingState.java,Eclipse JDT v3.4,Observer,1
+Eclipse JDT v3.4/src/org/eclipse/jdt/core/dom/ASTVisitor.java,Eclipse JDT v3.4,Visitor,1
+Emma/core/java12/com/vladium/emma/report/AbstractItemVisitor.java,Emma,Visitor,1
+Emma/core/java12/com/vladium/emma/instr/InstrVisitor.java,Emma,Visitor,1
+GanttProject v1.10.2/src/net/sourceforge/ganttproject/task/TaskManagerImpl.java,GanttProject v1.10.2,Facade,1
+Generic-Graph-View/org.eclipse.xtext.graphview/emf-gen/org/eclipse/xtext/graphview/instancemodel/AbstractInstance.java,Generic-Graph-View,None,1
+Generic-Graph-View/org.eclipse.xtext.graphview.map/emf-gen/org/eclipse/xtext/graphview/map/graphViewMapping/impl/GraphViewMappingFactoryImpl.java,Generic-Graph-View,AbstractFactory,1
+Generic-Graph-View/org.eclipse.xtext.graphview.map/emf-gen/org/eclipse/xtext/graphview/map/graphViewMapping/AbstractMappingReference.java,Generic-Graph-View,None,1
+Generic-Graph-View/org.eclipse.xtext.graphview.style/src-gen/org/eclipse/xtext/graphview/style/graphViewStyle/impl/GraphViewStyleFactoryImpl.java,Generic-Graph-View,AbstractFactory,1
+Generic-Graph-View/org.eclipse.xtext.graphview/emf-gen/org/eclipse/xtext/graphview/instancemodel/impl/InstancemodelFactoryImpl.java,Generic-Graph-View,AbstractFactory,1
+Gombos/src/gombos/webbrowser/Browser.java,Gombos,Facade,1
+JEdit v4.2 From Source/org/gjt/sp/jedit/gui/DockableWindowManager.java,JEdit v4.2 (From Source),Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/standard/SelectionTool.java,JHotDraw v5.1,FactoryMethod,1
+JHotDraw v5.1/src/CH/ifa/draw/figures/LineConnection.java,JHotDraw v5.1,Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/standard/StandardDrawingView.java,JHotDraw v5.1,Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/figures/TextFigure.java,JHotDraw v5.1,Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/standard/StandardDrawing.java,JHotDraw v5.1,Observer,1
+JHotDraw v5.1/src/CH/ifa/draw/contrib/PolygonFigure.java,JHotDraw v5.1,Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/figures/PolyLineFigure.java,JHotDraw v5.1,Facade,1
+JHotDraw v5.1/src/CH/ifa/draw/standard/AbstractConnector.java,JHotDraw v5.1,Adapter,1
+JHotDraw v5.4b2/src/CH/ifa/draw/application/DrawApplication.java,JHotDraw v5.4b2,Facade,1
+JHotDraw v5.4b2/src/CH/ifa/draw/standard/StandardDrawing.java,JHotDraw v5.4b2,Observer,1
+JRefactory v2.6.24/src/org/acm/seguin/pretty/PrettyPrintVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/field/RemoveFieldFromSubclassVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLNestedType.java,JRefactory v2.6.24,Adapter,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/IdentifyMethodVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/RenameParameterVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLPackage.java,JRefactory v2.6.24,Facade,1
+JRefactory v2.6.24/src/org/acm/seguin/ide/common/MultipleDirClassDiagramReloader.java,JRefactory v2.6.24,Adapter,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLType.java,JRefactory v2.6.24,Facade,1
+JRefactory v2.6.24/src/org/acm/seguin/metrics/GatherData.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLMethod.java,JRefactory v2.6.24,Adapter,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/RemoveMethodVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/type/RenameTypeVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/summary/query/ChildClassSearcher.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/summary/TraversalVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLLine.java,JRefactory v2.6.24,Facade,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/field/RemoveFieldVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/parser/ChildrenVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/field/RenameSystemTraversal.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/FindLocalVariableDeclVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/RemoveMethodFromSubclassVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/NearMissVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/UMLField.java,JRefactory v2.6.24,Facade,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/AddMethodTypeVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/pretty/SpecialTokenVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/refactor/ExtractMethodDialog.java,JRefactory v2.6.24,Facade,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/method/MoveMethodVisitor.java,JRefactory v2.6.24,Visitor,1
+JRefactory v2.6.24/src/org/acm/seguin/uml/print/UMLPagePrinter.java,JRefactory v2.6.24,Adapter,1
+JRefactory v2.6.24/src/org/acm/seguin/refactor/type/RenameParentVisitor.java,JRefactory v2.6.24,Visitor,1
+JUnit v3.7/src/junit/framework/TestResult.java,JUnit v3.7,Observer,1
+Juzzle/src/org/game/Juzzle/JuzzlePanel.java,Juzzle,Facade,1
+LoL-Chat/src/com/rei/lolchat/service/XmppFacade.java,LoL-Chat,Facade,1
+Log4J v1.2.1/src/java/org/apache/log4j/Hierarchy.java,Log4J v1.2.1,Observer,1
+Log4J v1.2.1/src/java/org/apache/log4j/LogManager.java,Log4J v1.2.1,Facade,1
+Lucene v2.3.1/contrib/memory/src/java/org/apache/lucene/index/memory/MemoryIndex.java,Lucene v2.3.1,Facade,1
+Lucene v2.3.1/src/java/org/apache/lucene/index/IndexReader.java,Lucene v2.3.1,FactoryMethod,1
+Lucene v2.3.1/src/java/org/apache/lucene/index/IndexWriter.java,Lucene v2.3.1,Facade,1
+MapperXML v1.9.7/src/com/taursys/xml/TextField.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/xml/Form.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/html/HTMLCheckBox.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/servlet/ServletForm.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/servlet/ServletParameterDispatcher.java,MapperXML v1.9.7,Facade,1
+MapperXML v1.9.7/src/com/taursys/xml/SelectField.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/servlet/ServletInputDispatcher.java,MapperXML v1.9.7,Facade,1
+MapperXML v1.9.7/src/com/taursys/xml/Parameter.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/xml/DispatchingContainer.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/servlet/ServletTriggerDispatcher.java,MapperXML v1.9.7,Facade,1
+MapperXML v1.9.7/src/com/taursys/xml/DocumentElement.java,MapperXML v1.9.7,AbstractFactory,1
+MapperXML v1.9.7/src/com/taursys/dom/DOM_1_20000929_DocumentAdapter.java,MapperXML v1.9.7,Adapter,1
+Nutch v0.4/src/net/nutch/io/WritableComparable.java,Nutch v0.4,None,1
+Nutch v0.4/src/net/nutch/fetcher/FetcherOutput.java,Nutch v0.4,Facade,1
+Nutch v0.4/src/net/nutch/fetcher/Fetcher.java,Nutch v0.4,Facade,1
+OneSwarm/oneswarm_gwt_ui/gwt_incubator_minimal/com/google/gwt/libideas/resources/client/impl/ImageResourcePrototype.java,OneSwarm,None,1
+OneSwarm/az_src/src/com/aelitis/azureus/core/dht/router/impl/DHTRouterImpl.java,OneSwarm,Observer,1
+OpenJMail v1.0.9/src/net/larsan/email/pop/POPRetriever.java,OpenJMail v1.0.9,Facade,1
+PADL/src/padl/util/adapter/ClassAdapter.java,PADL,Adapter,1
+PADL Creator ClassFile/src/padl/creator/relationship/RelationshipAnalyzer.java,PADL Creator ClassFile,Facade,1
+PADL Statements Creator AOL/src/padl/statement/creator/aol/ModelAnnotator.java,PADL Statements Creator AOL,FactoryMethod,1
+PCGen v5.6.1/java/pcgen/gui/utils/TreeTableModelAdapter.java,PCGen v5.6.1,Adapter,1
+PCGen v5.6.1/java/pcgen/gui/utils/GuiFacade.java,PCGen v5.6.1,Facade,1
+PMD v1.8/src/net/sourceforge/pmd/RuleSetFactory.java,PMD v1.8,FactoryMethod,1
+PMD v1.8/src/net/sourceforge/pmd/symboltable/MethodScope.java,PMD v1.8,FactoryMethod,1
+PMD v1.8/src/net/sourceforge/pmd/symboltable/LocalScope.java,PMD v1.8,FactoryMethod,1
+PMD v1.8/src/net/sourceforge/pmd/Report.java,PMD v1.8,Observer,1
+PMD v1.8/src/net/sourceforge/pmd/cpd/cppast/SymtabManager.java,PMD v1.8,FactoryMethod,1
+PMD v1.8/src/net/sourceforge/pmd/ast/JavaParserVisitor.java,PMD v1.8,Visitor,1
+Pooka v2.0/src/net/suberic/pooka/StartupManager.java,Pooka v2.0,Facade,1
+Pooka v2.0/src/net/suberic/util/gui/propedit/PropertyEditorFactory.java,Pooka v2.0,FactoryMethod,1
+Rhino Common/src/org/mozilla/javascript/tools/debugger/TreeTableModelAdapter.java,Rhino Common,Adapter,1
+SADPJ/src/src/VISITOR/OrderVisitor.java,SADPJ,Visitor,1
+SADPJ/src/src/AbstractFactory/VehicleFactory.java,SADPJ,AbstractFactory,1
+SADPJ/src/src/AbstractFactory/LuxuryVehicleFactory.java,SADPJ,AbstractFactory,1
+SADPJ/src/src/ADAPTER/cls/AddressManager.java,SADPJ,Adapter,1
+SADPJ/src/src/OBSERVER/ReportManager.java,SADPJ,Observer,1
+SADPJ/src/src/AbstractFactory/NonLuxuryVehicleFactory.java,SADPJ,AbstractFactory,1
+SADPJ/src/src/FAÇADE/server/CustomerFacade.java,SADPJ,Facade,1
+SADPJ/src/src/DECORATOR/LoggerFactory.java,SADPJ,FactoryMethod,1
+SIP Communicator v1.0-draft/src/net/java/sip/communicator/impl/media/MediaServiceImpl.java,SIP Communicator v1.0-draft,Facade,1
+SIP Communicator v1.0-draft/src/net/java/sip/communicator/service/protocol/Call.java,SIP Communicator v1.0-draft,Observer,1
+SIP Communicator v1.0-draft/src/net/java/sip/communicator/service/protocol/ProtocolProviderFactory.java,SIP Communicator v1.0-draft,FactoryMethod,1
+SmartBIPrototype/src/com/dblab/client/gin/ClientGinjector.java,SmartBIPrototype,None,1
+TurtlePlayer/src/turtle/player/playlist/Playlist.java,TurtlePlayer,Observer,1
+UK-Ejemplos/src/kennedy/ar/banco/Sucursal.java,UK-Ejemplos,Observer,1
+UK-Ejemplos/src/kennedy/ar/banco/TrxManager.java,UK-Ejemplos,Observer,1
+Xalan v2.7.0/src/org/apache/xalan/xsltc/dom/DOMAdapter.java,Xalan v2.7.0,Adapter,1
+Xalan v2.7.0/src/org/apache/xpath/objects/XObjectFactory.java,Xalan v2.7.0,FactoryMethod,1
+Xalan v2.7.0/src/org/apache/xalan/templates/VarNameCollector.java,Xalan v2.7.0,Visitor,1
+Xerces v2.9.0/src/org/apache/xml/serialize/Serializer.java,Xerces v2.9.0,None,1
+activemq/activemq-core/src/main/java/org/apache/activemq/store/kahadb/KahaDBStore.java,activemq,Facade,1
+activemq/activemq-web/src/main/java/org/apache/activemq/web/RemoteJMXBrokerFacade.java,activemq,Facade,1
+activemq/activemq-core/src/main/java/org/apache/activemq/kaha/impl/async/JournalFacade.java,activemq,Facade,1
+activemq/activemq-web/src/main/java/org/apache/activemq/web/LocalBrokerFacade.java,activemq,Facade,1
+activemq/activemq-web/src/main/java/org/apache/activemq/web/BrokerFacadeSupport.java,activemq,Facade,1
+activemq/activemq-core/src/main/java/org/apache/activemq/kaha/impl/async/DataManagerFacade.java,activemq,Facade,1
+ant/src/main/org/apache/tools/ant/taskdefs/rmic/DefaultRmicAdapter.java,ant,Adapter,1
+ant/src/main/org/apache/tools/ant/TaskAdapter.java,ant,Adapter,1
+api/weld-spi/src/main/java/org/jboss/weld/injection/spi/helpers/AbstractResourceServices.java,api,FactoryMethod,1
+archaius/archaius-core/src/main/java/com/netflix/config/AbstractDynamicPropertyListener.java,archaius,Adapter,1
+argouml-0.32/src/org/argouml/uml/diagram/DiagramFactory.java,argouml-0.32,FactoryMethod,1
+argouml-0.32/src/org/argouml/kernel/ProjectManager.java,argouml-0.32,Facade,1
+argouml-0.32/src/org/argouml/uml/ui/UMLModelElementTaggedValueProxy.java,argouml-0.32,Adapter,1
+betterFORM/web/src/main/java/de/betterform/agent/web/flux/FluxFacade.java,betterFORM,Facade,1
+biojava-legacy/core/src/main/java/org/biojava/bio/seq/io/SeqIOTools.java,biojava-legacy,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/dnd/resources/SelectionDropTargetManager.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/dnd/resources/ResourceSetPresenterDropCommandFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/core/resources/ui/HideIfEmptyResourceSetAvatarFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/services/NcboRestUrlBuilderFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/core/resources/ui/DisableIfEmptyResourceSetAvatarFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/services/NcboJsonpRestUrlBuilderFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/workbench/ui/configuration/ViewWindowContentProducer.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/client/core/resources/ui/UpdateResourceSetAvatarLabelFactory.java,biomixer,FactoryMethod,1
+biomixer/src/org/thechiselgroup/biomixer/shared/svg/text_renderer/TextSvgElementFactory.java,biomixer,FactoryMethod,1
+ccw/ccw.core/src/java/ccw/ClojureCore.java,ccw,Facade,1
+cdk/generator/src/main/java/org/richfaces/cdk/xmlconfig/model/ElementAdapterBase.java,cdk,Adapter,1
+cdk/generator/src/main/java/org/richfaces/cdk/model/SimpleVisitor.java,cdk,Visitor,1
+cdo/plugins/org.eclipse.net4j.db/src/org/eclipse/net4j/spi/db/DBAdapter.java,cdo,Facade,1
+cdo/plugins/org.eclipse.emf.cdo.common/src/org/eclipse/emf/cdo/common/revision/delta/CDOFeatureDeltaVisitor.java,cdo,Visitor,1
+cdo/plugins/org.eclipse.emf.cdo.common/src/org/eclipse/emf/cdo/spi/common/revision/CDOFeatureDeltaVisitorImpl.java,cdo,Visitor,1
+cdo/plugins/org.eclipse.emf.cdo.defs/src/org/eclipse/emf/cdo/defs/impl/CDODefsFactoryImpl.java,cdo,AbstractFactory,1
+cdt/core/org.eclipse.cdt.ui/src/org/eclipse/cdt/internal/ui/refactoring/DocumentAdapter.java,cdt,Facade,1
+cdt/core/org.eclipse.cdt.core/parser/org/eclipse/cdt/internal/core/dom/parser/cpp/semantics/CPPSemantics.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.core/src/org/eclipse/cdt/internal/formatter/CodeFormatterVisitor.java,cdt,Visitor,1
+cdt/debug/org.eclipse.cdt.debug.mi.core/src/org/eclipse/cdt/debug/mi/core/MITTYAdapter.java,cdt,Adapter,1
+cdt/core/org.eclipse.cdt.core/parser/org/eclipse/cdt/internal/core/pdom/indexer/IndexerASTVisitor.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.ui/src/org/eclipse/cdt/internal/ui/DeferredCWorkbenchAdapter.java,cdt,Adapter,1
+cdt/core/org.eclipse.cdt.ui/src/org/eclipse/cdt/internal/ui/editor/DocumentAdapter.java,cdt,Facade,1
+cdt/core/org.eclipse.cdt.ui/src/org/eclipse/cdt/internal/ui/buildconsole/MultiBuildConsoleAdapter.java,cdt,Adapter,1
+cdt/core/org.eclipse.cdt.core/model/org/eclipse/cdt/core/settings/model/util/IPathSettingsContainerVisitor.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.ui/src/org/eclipse/cdt/internal/ui/compare/CStructureCreatorVisitor.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.core/parser/org/eclipse/cdt/internal/core/dom/rewrite/changegenerator/ChangeGeneratorWriterVisitor.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.core/model/org/eclipse/cdt/core/model/ICElementVisitor.java,cdt,Visitor,1
+cdt/core/org.eclipse.cdt.core/parser/org/eclipse/cdt/internal/core/pdom/indexer/ProjectIndexerInputAdapter.java,cdt,Facade,1
+cxf/tools/corba/src/main/java/org/apache/cxf/tools/corba/processors/idl/ObjectReferenceVisitor.java,cxf,Visitor,1
+de-webapp/src/main/java/org/iplantc/de/client/services/TemplateServiceFacade.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/services/FileEditorServiceFacade.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/views/windows/DECatalogWindow.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/services/DiskResourceServiceFacade.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/views/panels/DataMainPanel.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/views/panels/ManageCollaboratorsPanel.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/views/panels/MyAnalysesPanel.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/utils/NotificationHelper.java,de-webapp,Facade,1
+de-webapp/src/main/java/org/iplantc/de/client/views/DesktopView.java,de-webapp,Facade,1
+emf.compare/plugins/org.eclipse.emf.compare/src-gen/org/eclipse/emf/compare/Match.java,emf.compare,None,1
+faban/driver/src/com/sun/faban/driver/transport/util/TimedSocketFactory.java,faban,FactoryMethod,1
+faban/harness/src/com/sun/faban/harness/engine/RunQ.java,faban,Facade,1
+faban/harness/src/com/sun/faban/harness/engine/GenericBenchmark.java,faban,Facade,1
+harmony-classlib/modules/luni/src/main/java/java/util/Observable.java,harmony-classlib,Observer,1
+hivedb/src/main/java/org/hivedb/Hive.java,hivedb,Facade,1
+iPage/src/main/java/com/github/zhongl/api/RangeIndexCodec.java,iPage,FactoryMethod,1
+infinitest/infinitest-eclipse/src/main/java/org/infinitest/eclipse/workspace/ProjectFacade.java,infinitest,Facade,1
+infinitest/infinitest-eclipse/src/main/java/org/infinitest/eclipse/workspace/EclipseWorkspace.java,infinitest,Facade,1
+jabylon/de.jutzig.jabylon.users/src/main/java/de/jutzig/jabylon/users/impl/UsersFactoryImpl.java,jabylon,AbstractFactory,1
+jackrabbit/jackrabbit-core/src/main/java/org/apache/jackrabbit/core/security/authorization/AccessControlConstants.java,jackrabbit,None,1
+jakarta-log4j-1.2.8/src/org/apache/log4j/Hierarchy.java,jakarta-log4j-1.2.8,Observer,1
+jakarta-log4j-1.2.8/src/org/apache/log4j/DefaultCategoryFactory.java,jakarta-log4j-1.2.8,FactoryMethod,1
+jakarta-log4j-1.2.8/src/org/apache/log4j/LogManager.java,jakarta-log4j-1.2.8,Facade,1
+jakarta-struts-1.2.4-src/share/org/apache/struts/tiles/definition/ComponentDefinitionsFactoryWrapper.java,jakarta-struts-1.2.4-src,Facade,1
+jakarta-struts-1.2.4-src/share/org/apache/struts/config/ModuleConfigFactory.java,jakarta-struts-1.2.4-src,FactoryMethod,1
+jakarta-struts-1.2.4-src/share/org/apache/struts/action/RequestProcessor.java,jakarta-struts-1.2.4-src,Facade,1
+java-design-patterns/visitor/src/main/java/com/iluwatar/visitor/CommanderVisitor.java,java-design-patterns,Visitor,1
+java-design-patterns/adapter/src/main/java/com/iluwatar/adapter/FishingBoatAdapter.java,java-design-patterns,Adapter,1
+java-design-patterns/visitor/src/main/java/com/iluwatar/visitor/SoldierVisitor.java,java-design-patterns,Visitor,1
+java-design-patterns/visitor/src/main/java/com/iluwatar/visitor/SergeantVisitor.java,java-design-patterns,Visitor,1
+java-game-server/jetclient/src/main/java/org/menacheri/jetclient/communication/MessageBuffer.java,java-game-server,None,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/classic/OracleRegistrationDAOFactory.java,java-patterns,AbstractFactory,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/cleaner/RegistrationDAOCompositeFactory.java,java-patterns,AbstractFactory,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/classic/RegistrationDAOAbstractFactory.java,java-patterns,AbstractFactory,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/cleaner/OracleRegistrationDAOFactory.java,java-patterns,AbstractFactory,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/classic/MySQLRegistrationDAOFactory.java,java-patterns,AbstractFactory,1
+java-patterns/src/main/java/org/abqjug/javapatterns/abstractfactory/cleaner/MySQLRegistrationDAOFactory.java,java-patterns,AbstractFactory,1
+javassist/src/main/javassist/scopedpool/ScopedClassPoolFactoryImpl.java,javassist,FactoryMethod,1
+jbehave-core/jbehave-weld/src/main/java/org/jbehave/core/junit/weld/WeldAnnotatedPathRunner.java,jbehave-core,AbstractFactory,1
+jbehave-core/jbehave-core/src/main/java/org/jbehave/core/embedder/Embedder.java,jbehave-core,Facade,1
+jbehave-core/examples/trader-guice/src/main/java/org/jbehave/examples/trader/guice/AnnotatedEmbedderUsingGuiceAndSteps.java,jbehave-core,Facade,1
+jbehave-core/examples/trader/src/main/java/org/jbehave/examples/trader/steps/SearchSteps.java,jbehave-core,None,1
+jbehave-core/jbehave-core/src/main/java/org/jbehave/core/reporters/StackTraceFormatter.java,jbehave-core,None,1
+jfreechart-1.0.11/source/org/jfree/chart/ChartFactory.java,jfreechart-1.0.11,FactoryMethod,1
+jfreechart-1.0.11/source/org/jfree/chart/plot/CategoryPlot.java,jfreechart-1.0.11,Observer,1
+jfreechart-1.0.12/source/org/jfree/chart/ChartFactory.java,jfreechart-1.0.12,FactoryMethod,1
+jge3d/src/engine/monitoring/Subject.java,jge3d,None,1
+jogetworkflow/wflow-formsweb/src/main/java/org/joget/form/model/FormFacade.java,jogetworkflow,Facade,1
+jogetworkflow/wflow-wfweb/src/main/java/org/joget/workflow/model/WorkflowFacade.java,jogetworkflow,Facade,1
+jruby/core/src/main/java/org/jruby/parser/Parser.java,jruby,Facade,1
+jruby/core/src/main/java/org/jruby/runtime/MethodFactory.java,jruby,FactoryMethod,1
+maven-3/maven-compat/src/main/java/org/apache/maven/artifact/repository/ArtifactRepositoryFactory.java,maven-3,None,1
+maven-3/maven-core/src/main/java/org/apache/maven/project/DefaultProjectBuilder.java,maven-3,Facade,1
+maven-3/maven-model-builder/src/main/java/org/apache/maven/model/interpolation/ModelInterpolator.java,maven-3,None,1
+maven-3/maven-model-builder/src/main/java/org/apache/maven/model/plugin/LifecycleBindingsInjector.java,maven-3,None,1
+maven-3/maven-model-builder/src/main/java/org/apache/maven/model/building/DefaultModelBuilder.java,maven-3,Facade,1
+mongkie/PrefuseLibrary/src/prefuse/data/Tuple.java,mongkie,None,1
+mongkie/PrefuseLibrary/src/prefuse/visual/DecoratorItem.java,mongkie,None,1
+ocl/examples/org.eclipse.ocl.examples.xtext.oclinecore/emf-gen/org/eclipse/ocl/examples/xtext/oclinecore/oclinEcoreCST/impl/OCLinEcoreCSTFactoryImpl.java,ocl,AbstractFactory,1
+openejb/openejb/container/openejb-core/src/main/java/org/apache/openejb/cdi/ThreadSingletonService.java,openejb,None,1
+osate2-core/org.osate.aadl2/src/org/osate/aadl2/EventDataPort.java,osate2-core,None,1
+osate2-core/org.osate.aadl2/src/org/osate/aadl2/SubprogramAccess.java,osate2-core,None,1
+osate2-core/org.osate.aadl2/src/org/osate/aadl2/impl/Aadl2FactoryImpl.java,osate2-core,FactoryMethod,1
+patra/trunk/src/main/java/com/sdi/pws/gui/compo/db/tree/TreeViewDatabase.java,patra,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/SpellSupportFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/CharacterLevelsFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/persistence/lst/LstSystemLoader.java,pcgen-svn,Observer,1
+pcgen-svn/code/src/java/pcgen/core/term/TermEvaluatorBuilderPCStat.java,pcgen-svn,FactoryMethod,1
+pcgen-svn/code/src/java/pcgen/core/DataSet.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/core/term/EvaluatorFactory.java,pcgen-svn,FactoryMethod,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/CharacterFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/system/FacadeFactory.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/DescriptionFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/GeneralChooserFacadeBase.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/core/PlayerCharacter.java,pcgen-svn,Observer,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/CompanionSupportFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/EquipmentSetFacadeImpl.java,pcgen-svn,Facade,1
+pcgen-svn/code/src/java/pcgen/gui2/facade/LanguageChooserFacadeImpl.java,pcgen-svn,Facade,1
+petals-studio/plugins/com.ebmwebsourcing.jbi.core.metamodel/src-model/com/sun/java/xml/ns/jbi/DocumentRoot.java,petals-studio,None,1
+petals-studio/plugins/com.ebmwebsourcing.petals.services.filetransfer/src-model/com/ebmwebsourcing/petals/services/filetransfer/filetransfer3/impl/Filetransfer3FactoryImpl.java,petals-studio,FactoryMethod,1
+po-mindstorms/src/java/penoplatinum/grid/FacadeSector.java,po-mindstorms,Facade,1
+poi/src/ooxml/java/org/apache/poi/ss/usermodel/WorkbookFactory.java,poi,FactoryMethod,1
+poi/src/java/org/apache/poi/hssf/usermodel/HSSFWorkbook.java,poi,Facade,1
+poi/src/java/org/apache/poi/poifs/filesystem/POIFSFileSystem.java,poi,Facade,1
+poi/src/java/org/apache/poi/hssf/record/RecordFactory.java,poi,FactoryMethod,1
+refactoring_guru/abstract_factory/example/checkboxes/Checkbox.java,refactoring_guru,None,1
+refactoring_guru/factory_method/example/factory/Dialog.java,refactoring_guru,FactoryMethod,1
+refactoring_guru/visitor/example/visitor/Visitor.java,refactoring_guru,Visitor,1
+rhino/src/org/mozilla/javascript/ContextFactory.java,rhino,FactoryMethod,1
+rhino/toolsrc/org/mozilla/javascript/tools/shell/Main.java,rhino,Facade,1
+santuario-java/src/main/java/org/apache/xml/security/stax/impl/securityToken/SecurityTokenFactory.java,santuario-java,FactoryMethod,1
+santuario-java/src/main/java/org/apache/xml/security/stax/impl/securityToken/SecurityTokenFactoryImpl.java,santuario-java,FactoryMethod,1
+see/src/main/java/see/parser/config/ConfigBuilder.java,see,FactoryMethod,1
+smsc-server/smsclet-api/src/main/java/org/apache/smscserver/smsclet/Smsclet.java,smsc-server,None,1
+smsc-server/core/src/main/java/org/apache/smscserver/impl/DefaultSmscStatistics.java,smsc-server,Observer,1
+smsc-server/core/src/main/java/org/apache/smscserver/impl/DefaultSmscServerContext.java,smsc-server,FactoryMethod,1
+smsc-server/core/src/main/java/org/apache/smscserver/SmscServerFactory.java,smsc-server,FactoryMethod,1
+smsc-server/core/src/main/java/org/apache/smscserver/message/DBMessageManagerFactory.java,smsc-server,FactoryMethod,1
+smsc-server/smsclet-api/src/main/java/org/apache/smscserver/smsclet/Authentication.java,smsc-server,None,1
+soapui/src/java/com/eviware/soapui/support/editor/views/xml/source/XmlSourceEditorViewFactory.java,soapui,FactoryMethod,1
+soapui/src/java/com/eviware/soapui/impl/rest/panels/method/RestMethodPanelBuilder.java,soapui,FactoryMethod,1
+soapui/src/java/com/eviware/soapui/impl/rest/panels/request/RestRequestPanelBuilder.java,soapui,FactoryMethod,1
+soapui/src/java/com/eviware/soapui/impl/EmptyPanelBuilder.java,soapui,FactoryMethod,1
+spring-migration-analyzer/contributions/src/main/java/org/springframework/migrationanalyzer/contributions/bytecode/DelegatingClassVisitorFactory.java,spring-migration-analyzer,FactoryMethod,1
+spring-stringtemplate/src/main/java/com/watchitlater/spring/Encoder.java,spring-stringtemplate,None,1
+spring-stringtemplate/src/main/java/com/watchitlater/spring/StringTemplateViewResolver.java,spring-stringtemplate,FactoryMethod,1
+sslr/sslr-core/src/main/java/com/sonar/sslr/api/flow/ExecutionFlowEngine.java,sslr,Observer,1
+sslr/sslr-core/src/main/java/com/sonar/sslr/api/flow/ExecutionFlowVisitor.java,sslr,None,1
+stratosphere/nephele/nephele-server/src/main/java/eu/stratosphere/nephele/execution/RuntimeEnvironment.java,stratosphere,Observer,1
+zk/zcommon/src/org/zkoss/idom/input/DefaultIDOMFactory.java,zk,AbstractFactory,1
+zk/zk/src/org/zkoss/zk/ui/impl/AbstractUiFactory.java,zk,AbstractFactory,1
+zk/zk/src/org/zkoss/zk/ui/http/SimpleUiFactory.java,zk,AbstractFactory,1
+zk/zk/src/org/zkoss/zk/ui/http/SerializableUiFactory.java,zk,AbstractFactory,1

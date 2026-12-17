@@ -1,8 +1,3 @@
-# v5: Adapter gold whose root is the wrong role (not a wrapper).
-# JSON gold.active → false. Filename stays *_Adapter. v4 gold CSV is not edited.
-# Convert/stamp would restore active; re-run inactivate_adapter_wrong_root.py after stamp.
-# Not SGR_MISS recovery. Fan-out is not a reason to drop a real wrapper.
-# Columns: folder<TAB>stem
 JHotDraw_v5.1	subgraph_CH_ifa_draw_figures_RoundRectangleFigure_Adapter
 JHotDraw_v5.1	subgraph_CH_ifa_draw_contrib_PolygonHandle_Adapter
 JHotDraw_v5.1	subgraph_CH_ifa_draw_figures_FontSizeHandle_Adapter

@@ -1,0 +1,25 @@
+{
+  "fold": "fold_03",
+  "n_train_projects": 85,
+  "n_eval_projects": 12,
+  "n_visitor_balls": 2,
+  "n_train_graphs": 265,
+  "n_eval_graphs": 24,
+  "train_six": {
+    "Adapter": 23,
+    "Factory": 77,
+    "Facade": 81,
+    "Observer": 21,
+    "Visitor": 37,
+    "None": 26
+  },
+  "eval_six": {
+    "Adapter": 2,
+    "Factory": 8,
+    "Facade": 7,
+    "Observer": 2,
+    "Visitor": 3,
+    "None": 2
+  },
+  "missing_eval_six": []
+}

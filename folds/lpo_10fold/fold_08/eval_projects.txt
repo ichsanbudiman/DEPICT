@@ -1,0 +1,9 @@
+Eclipse_JDT_v3.4
+JUnit_v3.7
+Juzzle
+MapperXML_v1.9.7
+infinitest
+jge3d
+jruby
+mongkie
+patra

@@ -3,7 +3,6 @@ from symbolic_extractors.method_extractor import method_extractor
 
 
 class constructor_extractor(method_extractor):
-    """Extract ``constructor_declaration`` nodes as first-class Constructor facts."""
 
     def extract(self, node) -> dict:
         name_node = node.child_by_field_name("name")

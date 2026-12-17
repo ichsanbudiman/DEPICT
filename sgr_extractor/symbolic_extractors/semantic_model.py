@@ -1,9 +1,3 @@
-"""Semantic model: plain Python objects between AST extraction and graph building.
-
-Pipeline:
-  Java source → tree-sitter AST → nested dicts / Semantic Model → Graph (nodes/edges)
-"""
-
 from __future__ import annotations
 
 from dataclasses import dataclass, field
